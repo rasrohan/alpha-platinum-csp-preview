@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; manifest-src 'self'; connect-src 'self' https://api.open-meteo.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Platinum Auto Broker | Premium Vehicle Procurement Concierge</title>
+  <meta name="description" content="Alpha Platinum Auto Broker helps buyers source premium U.S. vehicles, with a focus on Georgia and expansion into South Florida under development.">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alpha Platinum Auto Broker">
+  <meta property="og:title" content="Alpha Platinum Auto Broker | Premium Vehicle Procurement Concierge">
+  <meta property="og:description" content="Premium U.S. vehicle sourcing support for qualified domestic and international buyers.">
+  <meta property="og:url" content="https://alphaplatinumautobroker.com/">
+  <meta property="og:image" content="https://alphaplatinumautobroker.com/showroom-hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://alphaplatinumautobroker.com/">
+  <link rel="icon" type="image/png" href="alpha-platinum-mark.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="showroom-hero.png" as="image">
+  <link rel="stylesheet" href="styles.css?v=maria-chat-1">
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+  <p class="preview-notice" role="note"><strong>Staging preview.</strong> Use fictional details only. Checkout and messaging are disabled here.</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="topbar">
+    <a class="brand" href="#main-content" aria-label="Alpha Platinum Auto Broker home">
+      <span class="brand-mark">
+        <img src="alpha-platinum-mark.png" alt="" aria-hidden="true">
+      </span>
+      <span>
+        <strong>Alpha Platinum</strong>
+        <small>Auto Broker</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#showroom">Showroom</a>
+      <a href="#source">Custom Sourcing</a>
+      <a href="#process">Process</a>
+      <a href="#standards">Standards</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="refunds.html" data-refund-link>Refund Policy</a>
+    </nav>
+    <button class="language-toggle" type="button" aria-label="Language toggle">
+      <span class="active" data-lang="en">EN</span>
+      <span data-lang="es">ES</span>
+    </button>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="showroom-hero.png" alt="Dark premium vehicle showroom with luxury cars">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Rowtronic LLC DBA</p>
+        <h1 id="hero-title">Alpha Platinum Auto Broker</h1>
+        <p class="hero-copy">A vehicle sourcing concierge and virtual showroom for buyers seeking premium U.S. vehicles. Our sourcing focus is Georgia, with expansion into South Florida under development.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#showroom">Browse Showroom</a>
+          <a class="button secondary" href="#source">Tell Us What You Want</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="region-strip" aria-label="Service regions">
+      <div>
+        <span>Primary sourcing lanes</span>
+        <strong>Georgia Vehicle Sourcing</strong>
+      </div>
+      <div>
+        <span>Expansion lane</span>
+        <strong>South Florida Expansion</strong>
+      </div>
+      <div>
+        <span>Buyer support</span>
+        <strong>International Intake + Export Coordination</strong>
+      </div>
+    </section>
+
+    <section class="atl-widget" aria-label="Atlanta operations desk time and weather">
+      <div class="atl-widget-panel atl-widget-head">
+        <span id="atlWidgetLabel">ATL operations desk</span>
+        <strong id="atlDate">Date unavailable</strong>
+      </div>
+      <div class="atl-widget-panel atl-time-panel">
+        <span id="atlTimeLabel">Atlanta local time</span>
+        <strong id="atlTime">Time unavailable</strong>
+      </div>
+      <div class="atl-widget-panel atl-weather-panel">
+        <span id="atlWeatherLabel">ATL weather watch</span>
+        <strong id="atlWeather">Weather unavailable</strong>
+      </div>
+      <div class="atl-widget-panel atl-status-panel">
+        <span id="atlStatusLabel">Desk status</span>
+        <strong id="atlStatus">Monitoring buyer requests</strong>
+      </div>
+    </section>
+
+    <section class="section" id="showroom">
+      <div class="section-heading">
+        <p class="eyebrow" id="showroomEyebrow">Virtual Showroom</p>
+        <h2 id="weeklyTitle">Featured Sourcing Targets</h2>
+        <p id="weeklyCopy">These examples show the kinds of vehicles we can search for on request. The selling dealer confirms availability and final pricing for any match.</p>
+      </div>
+      <div class="inventory-grid weekly-grid" id="weeklyGrid" aria-live="polite"></div>
+      <div class="section-heading showroom-secondary-heading">
+        <p class="eyebrow" id="opportunityEyebrow">Curated Sourcing Opportunities</p>
+        <h2 id="showroomTitle">Featured sourcing opportunities</h2>
+        <p id="showroomDisclaimer">The showroom displays example specifications for your search. The selling dealer confirms availability, pricing, and the VIN of any vehicle offered.</p>
+      </div>
+      <div class="inventory-grid" id="inventoryGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">Built From Real Service Experience</p>
+        <h2>A concierge desk for serious vehicle buyers</h2>
+        <p>Alpha Platinum Auto Broker was registered in Georgia in 2023 after years of seeing the same opportunity: overseas buyers want access to premium U.S. vehicles, but they need a trustworthy local process to help find, verify, and coordinate the right deal.</p>
+      </div>
+      <div class="about-grid">
+        <details class="about-story">
+          <summary>Founder Background</summary>
+          <div>
+            <p>The foundation is more than 25 years of customer service, logistics, field support, and dispatch experience across New York, South Florida, and Atlanta. That includes bus operations with Adirondack and New York Transit in Albany, nine years as a Dish Network installer and lead technician in South Florida, and more than 16 years as a technician and dispatcher with Prime Rangers Inc. in Atlanta.</p>
+            <p>The idea began in 2018 with a conversation near Atlanta’s airport about helping international buyers source U.S. vehicles.</p>
+          </div>
+        </details>
+        <article class="partner-lanes">
+          <h3>Sourcing Lanes</h3>
+          <p>We focus on Georgia and are exploring sourcing options in South Florida.</p>
+          <p>We confirm dealer participation and vehicle availability for each request.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-section" id="source">
+      <div class="source-panel">
+        <p class="eyebrow">Custom Procurement Intake</p>
+        <h2>Tell us what you’re looking for</h2>
+        <p>Prepare a request with your vehicle preferences, budget, destination, and timing. Send it to Alpha Platinum for review so the team can confirm the search scope and service fee with you.</p>
+        <div class="fee-box">
+          <div>
+            <span>Estimated concierge service fee only</span>
+            <strong id="feeLabel">Standard Concierge</strong>
+            <small id="feeBoundary">Vehicle price, shipping, taxes, title, dealer, customs, and export costs are separate.</small>
+          </div>
+          <strong id="feeAmount">$699</strong>
+        </div>
+        <p><a class="refund-policy-link" href="refunds.html" data-refund-link target="_blank" rel="noopener">Refund Policy (opens in a new tab)</a></p>
+      </div>
+
+      <form class="intake-form" id="intakeForm">
+        <noscript><p>Online intake needs JavaScript. Call <a href="tel:+16783870355">+1 (678) 387-0355</a> to start a request.</p></noscript>
+        <div class="form-grid">
+          <label>
+            Full name
+            <input id="fullName" name="fullName" autocomplete="name" required placeholder="Client name">
+          </label>
+          <label>
+            Email
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
+          </label>
+          <label>
+            WhatsApp / phone
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+1 678 387 0355">
+          </label>
+          <label>
+            Destination country
+            <select id="country" name="country" autocomplete="country-name" required>
+              <option value="">Select destination country</option>
+            </select>
+          </label>
+          <label>
+            Vehicle year
+            <select id="vehicleYear" name="vehicleYear" required>
+              <option value="">Select year</option>
+              <option>2027</option>
+              <option>2026</option>
+              <option>2025</option>
+              <option>2024</option>
+              <option>2023</option>
+              <option>2022</option>
+              <option>2021</option>
+              <option>2020</option>
+              <option>2019</option>
+            </select>
+          </label>
+          <label>
+            Vehicle make
+            <select id="vehicleMake" name="vehicleMake" required>
+              <option value="">Select make</option>
+            </select>
+          </label>
+          <label>
+            Vehicle model
+            <input id="vehicleModel" name="vehicleModel" list="modelOptions" required placeholder="Select or type model">
+            <datalist id="modelOptions"></datalist>
+          </label>
+          <label>
+            Budget in USD
+            <select id="budget" name="budget" required>
+              <option value="">Select range</option>
+              <option value="$20,000 - $34,999">$20,000 - $34,999</option>
+              <option value="$35,000 - $60,000">$35,000 - $60,000</option>
+              <option value="$60,000 - $120,000">$60,000 - $120,000</option>
+              <option value="$120,000+ team review">$120,000+ team review</option>
+            </select>
+          </label>
+          <label>
+            Maximum mileage
+            <select id="maxMileage" name="maxMileage" required>
+              <option value="">Select mileage</option>
+              <option value="15000">Under 15,000 mi</option>
+              <option value="25000">Under 25,000 mi</option>
+              <option value="40000">Under 40,000 mi</option>
+              <option value="60000">Under 60,000 mi</option>
+              <option value="any">Flexible</option>
+            </select>
+          </label>
+          <label>
+            Preferred exterior color
+            <select id="vehicleColor" name="vehicleColor" required>
+              <option value="">Select color</option>
+            </select>
+          </label>
+          <label id="customColorWrap" class="hidden-field">
+            Custom color
+            <input id="customColor" name="customColor" placeholder="Type preferred color">
+          </label>
+          <label>
+            Destination port / city
+            <input id="destination" name="destination" required placeholder="Lagos, Dubai, Accra, Kingston">
+          </label>
+          <label>
+            Purchase timeline
+            <select id="timeline" name="timeline" required>
+              <option value="">Select timing</option>
+              <option>Ready now</option>
+              <option>Within 14 days</option>
+              <option>Within 30 days</option>
+              <option>Researching options</option>
+            </select>
+          </label>
+          <label>
+            <span id="tierLabel">Concierge service fee lane</span>
+            <input id="tierDisplay" class="readonly-tier" type="text" readonly value="Standard Concierge - $699 service fee only" aria-describedby="tierReason">
+            <input id="tier" name="tier" type="hidden" value="standard">
+            <span class="tier-note" id="tierReason">Fee lane is calculated from budget, destination, vehicle class, and sourcing complexity. Concierge fees do not include vehicle price, shipping, taxes, customs, title, dealer, or export costs.</span>
+          </label>
+          <label class="wide">
+            Must-have specs
+            <textarea id="specs" name="specs" rows="4" placeholder="Trim, engine, interior color, title preference, shipping needs..."></textarea>
+          </label>
+        </div>
+        <fieldset class="eligibility-panel">
+          <legend>Buyer eligibility confirmations</legend>
+          <label class="check-row">
+            <input id="ageConfirm" name="ageConfirm" type="checkbox" required>
+            <span>I confirm the buyer is 18 years of age or older.</span>
+          </label>
+          <label class="check-row">
+            <input id="bankConfirm" name="bankConfirm" type="checkbox" required>
+            <span>I confirm the buyer has a valid bank account or approved payment method for vehicle purchase funds.</span>
+          </label>
+          <label class="check-row">
+            <input id="idConfirm" name="idConfirm" type="checkbox" required>
+            <span>I confirm the buyer has valid government identification, such as a passport or valid driver's license.</span>
+          </label>
+          <label class="check-row">
+            <input id="privacyConsent" name="privacyConsent" type="checkbox" required>
+            <span id="privacyConsentLabel">I agree to the website Terms and acknowledge the Privacy Notice, and I consent to contact about this request.</span>
+          </label>
+          <p id="eligibilityNote">Destination selection does not guarantee export approval. Final eligibility depends on U.S. export requirements, sanctions screening, destination-country import rules, and licensed dealer documentation.</p>
+          <p class="legal-consent-note"><span id="legalReviewLabel">Review:</span> <a id="privacyNoticeLink" href="privacy.html">Privacy Notice</a> · <a id="termsLink" href="terms.html">Terms of Use</a></p>
+        </fieldset>
+        <div class="form-actions">
+          <button class="button primary" id="intakePrepare" type="submit" disabled>Prepare request</button>
+        </div>
+        <section id="intakeHandoff" class="intake-handoff" aria-labelledby="intakeHandoffTitle" hidden>
+          <h3 id="intakeHandoffTitle" tabindex="-1">Review and send your request</h3>
+          <p id="formNote" role="status"></p>
+          <label for="intakeDraft" id="intakeDraftLabel">Request draft</label>
+          <textarea id="intakeDraft" rows="6" readonly></textarea>
+          <div class="checkout-refund-note">
+            <p data-refund-summary>Concierge fee refunds: 70% if we cannot present a qualifying vehicle by the end of the agreed search period due to availability. 50% if you cancel during active sourcing before accepting a qualifying match or authorizing dealer handoff.</p>
+            <a class="refund-policy-link" href="refunds.html" data-refund-link target="_blank" rel="noopener">Refund Policy (opens in a new tab)</a>
+          </div>
+          <div class="form-actions">
+            <a class="button secondary" id="intakeEmail">Open email draft</a>
+            <a class="button secondary" id="intakeCheckout" hidden>Continue to Stripe</a>
+          </div>
+          <p id="intakePaymentNote"></p>
+        </section>
+      </form>
+      <button class="intake-reset-tab" id="intakeResetTab" type="button" aria-label="Reset buyer intake form">Reset</button>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="section-heading">
+        <p class="eyebrow">Concierge Sourcing Process</p>
+        <h2>From dream vehicle to serious sourcing request</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Choose the target</h3>
+          <p>Select a showroom vehicle or tell us the exact year, make, model, budget, mileage, color, and destination you want.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Confirm the request</h3>
+          <p>We review the vehicle goal, buyer readiness, destination, and sourcing level before active work begins.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Search real options</h3>
+          <p>Alpha Platinum checks available dealer inventory and presents serious options for the buyer to review.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Coordinate next steps</h3>
+          <p>The team supports communication, inspection questions, dealer handoff, and logistics guidance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section standards-section" id="standards" aria-labelledby="standards-title">
+      <div class="section-heading">
+        <p class="eyebrow" id="standardsEyebrow">Trust & Transaction Standards</p>
+        <h2 id="standards-title">Clear roles. Documented handoffs. No hidden promises.</h2>
+        <p id="standardsCopy">Our process is designed to give buyers, dealers, payment providers, and logistics teams a clear record of what Alpha Platinum does—and what remains with licensed third parties.</p>
+      </div>
+      <div class="standards-grid">
+        <article>
+          <span>01</span>
+          <h3>Published business identity</h3>
+          <p>Alpha Platinum Auto Broker operates as a DBA of Rowtronic LLC, with published business contact information and a defined operations contact.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Transparent service boundaries</h3>
+          <p>Concierge fees are separate from vehicle price, dealer charges, shipping, taxes, title, customs, and export costs.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Secure payment boundary</h3>
+          <p>Card details belong only in secure Stripe checkout. Maria and the public intake never ask buyers to submit card or bank credentials.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Reference-based handoff</h3>
+          <p>Each prepared request receives an APAB Lead ID so the buyer request, payment reference, and team review can be matched.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section disclosures" id="contact">
+      <div class="contact-card">
+        <img class="contact-logo" src="alpha-platinum-logo.png" alt="Alpha Platinum Auto Broker logo">
+        <p class="eyebrow">Business Registry</p>
+        <h2>Rowtronic LLC</h2>
+        <p><strong>DBA:</strong> Alpha Platinum Auto Broker</p>
+        <p><strong>Email:</strong> <a href="mailto:rowtronicconsulting@gmail.com">rowtronicconsulting@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+16783870355">+1 (678) 387-0355</a></p>
+        <p><strong>Address:</strong> 909 Eagles Landing Pkwy Ste 440 #2159, Stockbridge, GA 30281</p>
+        <hr>
+        <p><strong>Operations Manager:</strong> Lance Johnson</p>
+        <p><strong>Operations Cell:</strong> <a href="tel:+15186987516">+1 (518) 698-7516</a></p>
+      </div>
+      <div class="disclosure-copy">
+        <h2>Corporate & logistics disclosures</h2>
+        <p>Alpha Platinum Auto Broker operates as a DBA of Rowtronic LLC. Our service focuses on buyer intake, vehicle sourcing support, procurement coordination, dealer communication, and logistics guidance.</p>
+        <p>Alpha Platinum provides independent sourcing support. The licensed selling dealer confirms vehicle availability and final sale terms.</p>
+        <p>Alpha Platinum Auto Broker does not directly sell, finance, title, or export vehicles. Final vehicle sale terms, title documentation, taxes, fees, dealer paperwork, export documentation, sanctions screening, destination import eligibility, and customs requirements are handled by the licensed selling dealer and applicable third-party providers.</p>
+      </div>
+    </section>
+  </main>
+
+  <button class="maria-launcher" id="mariaLauncher" type="button" aria-label="Chat with Maria">
+    <img src="assets/maria-v3-avatar-blueprint.jpg" alt="" aria-hidden="true">
+    <span>Chat with Maria</span>
+  </button>
+  <button class="maria-nudge" id="mariaNudge" type="button" aria-label="Open Maria assistant">
+    <span id="mariaNudgeText">Need help choosing? I can prepare your request.</span>
+  </button>
+
+  <aside class="maria-popover" id="mariaPopover" aria-live="polite" aria-hidden="true">
+    <div class="maria-widget-card" role="dialog" aria-modal="false" aria-labelledby="mariaWidgetTitle">
+      <div class="maria-top-actions">
+        <button class="maria-reset" id="mariaSpeak" type="button" hidden>Play Maria intro</button>
+        <button class="maria-reset" id="mariaReset" type="button" aria-label="Reset Maria assistant">Reset</button>
+        <button class="maria-close" id="mariaClose" type="button" aria-label="Close Maria assistant">X</button>
+      </div>
+      <div class="maria-widget-head">
+        <img src="assets/maria-v3-avatar-blueprint.jpg" alt="Maria, Alpha Platinum AI receptionist">
+        <div>
+          <p class="eyebrow" id="mariaWidgetKicker">Maria · AI concierge assistant</p>
+          <h2 id="mariaWidgetTitle">Need help choosing?</h2>
+          <p id="mariaWidgetMessage">Maria can collect your vehicle request and prepare it clearly for the Alpha Platinum team.</p>
+          <div class="maria-status">
+            <i aria-hidden="true"></i>
+            <strong id="mariaWidgetState">Ready</strong>
+          </div>
+          <p class="maria-lead-id" hidden><span id="mariaLeadLabel">Lead ID</span>: <strong id="mariaLeadId"></strong></p>
+        </div>
+      </div>
+      <form class="maria-widget-form" id="mariaWidgetForm">
+        <div class="maria-conversation" id="mariaConversation" role="log" aria-label="Conversation with Maria"></div>
+        <div class="maria-step-meter" aria-hidden="true">
+          <span id="mariaStepLabel">Step 1 of 9</span>
+          <i><b id="mariaStepProgress"></b></i>
+        </div>
+        <label class="maria-composer" data-maria-step="vehicle"><span id="mariaVehicleLabel">Message Maria</span><textarea id="mariaVehicle" name="vehicle" rows="2" placeholder="I’m looking for a 2024 Mercedes-Benz G-Class"></textarea></label>
+        <label data-maria-step="name"><span id="mariaNameLabel">Full name</span><input id="mariaName" name="name" autocomplete="name" placeholder="Client name"></label>
+        <div class="maria-field-row" data-maria-step="destination">
+          <label><span id="mariaDestinationLabel">Destination</span><input id="mariaDestination" name="destination" placeholder="Jamaica"></label>
+          <label><span id="mariaBudgetLabel">Budget in USD</span><select id="mariaBudget" name="budget"><option value="">Select range</option></select></label>
+        </div>
+        <label data-maria-step="address"><span id="mariaAddressLabel">Destination city or port</span><input id="mariaAddress" name="address" placeholder="Kingston, Jamaica"></label>
+        <div class="maria-field-row" data-maria-step="mileage">
+          <label><span id="mariaMileageLabel">Maximum mileage</span><input id="mariaMileage" name="mileage" placeholder="Under 25,000 mi"></label>
+          <label>
+            <span id="mariaTimelineLabel">Timeline</span>
+            <select id="mariaTimeline" name="timeline">
+              <option>Ready now</option>
+              <option>Within 14 days</option>
+              <option>Within 30 days</option>
+              <option>Researching options</option>
+            </select>
+          </label>
+        </div>
+        <label data-maria-step="contact"><span id="mariaContactLabel">Email or WhatsApp</span><input id="mariaContact" name="contact" autocomplete="email" placeholder="name@example.com"></label>
+        <label data-maria-step="question"><span id="mariaQuestionLabel">Anything else Maria should add?</span><textarea id="mariaQuestion" name="question" rows="3" placeholder="Trim, color, shipping needs, timing..."></textarea></label>
+        <div class="maria-confirm-card" data-maria-step="confirm">
+          <strong id="mariaConfirmTitle">Confirm buyer details</strong>
+          <p id="mariaConfirmSummary">Review the buyer name, destination details, and vehicle request before Maria prepares the packet.</p>
+          <label class="maria-check-row"><input id="mariaConfirm" name="confirm" type="checkbox"><span id="mariaConfirmLabel">The buyer name and destination details look correct.</span></label>
+        </div>
+        <label class="maria-check-row" data-maria-step="consent"><input id="mariaConsent" name="consent" type="checkbox"><span id="mariaConsentLabel">I consent to Alpha Platinum / Rowtronic contacting me about this request and acknowledge the Privacy Notice.</span></label>
+        <p class="maria-legal-note" data-maria-step="consent"><a id="mariaPrivacyLink" href="privacy.html">Privacy Notice</a> · <a id="mariaTermsLink" href="terms.html">Terms of Use</a></p>
+        <div class="maria-step-actions">
+          <button class="button secondary" id="mariaBack" type="button">Back</button>
+          <button class="button secondary" id="mariaNext" type="button">Next</button>
+        </div>
+        <button class="button primary full" id="mariaPrepare" type="submit">Prepare buyer request</button>
+      </form>
+      <section class="maria-widget-result" aria-live="polite">
+        <p id="mariaReply">Hi, I'm Maria. Tell me a little about your dream car and I will prepare it clearly for the team.</p>
+        <div class="maria-checkout-preview" id="mariaCheckoutPreview">
+          <span id="mariaFeeLane">Premium Concierge Service</span>
+          <strong id="mariaFeeAmount">$1,499</strong>
+          <div class="checkout-refund-note">
+            <p data-refund-summary>Concierge fee refunds: 70% if we cannot present a qualifying vehicle by the end of the agreed search period due to availability. 50% if you cancel during active sourcing before accepting a qualifying match or authorizing dealer handoff.</p>
+            <a class="refund-policy-link" href="refunds.html" data-refund-link target="_blank" rel="noopener">Refund Policy (opens in a new tab)</a>
+          </div>
+          <button class="button secondary full" id="mariaCheckoutButton" type="button">Continue to secure website checkout</button>
+          <small id="mariaPaymentNote">This is the concierge service fee only. It does not include vehicle price, shipping, taxes, customs, title, dealer, or export costs. Maria does not collect card details in chat.</small>
+        </div>
+        <div class="maria-handoff-actions" id="mariaHandoffActions" aria-hidden="true">
+          <button class="button secondary full" id="mariaEmailHandoff" type="button" aria-expanded="false" aria-controls="mariaEmailOptions">Email request</button>
+          <div id="mariaEmailOptions" class="maria-email-options" hidden>
+            <p id="mariaEmailInstructions">Choose your email service, review the request, then press Send there. If no draft opens, copy the request below.</p>
+            <p class="maria-email-address">rowtronicconsulting@gmail.com</p>
+            <div class="maria-email-links">
+              <a class="button secondary" id="mariaGmailHandoff" href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Open Gmail</a>
+              <a class="button secondary" id="mariaMailAppHandoff" href="mailto:rowtronicconsulting@gmail.com">Open email app</a>
+            </div>
+            <button class="button secondary full" id="mariaCopyRequest" type="button">Copy full request</button>
+            <details id="mariaEmailDraftDetails">
+              <summary id="mariaEmailDraftLabel">Review full email</summary>
+              <textarea id="mariaEmailDraft" readonly rows="7" aria-labelledby="mariaEmailDraftLabel"></textarea>
+            </details>
+            <p id="mariaEmailStatus" class="maria-email-status" role="status" aria-live="polite"></p>
+          </div>
+          <a class="button secondary full" id="mariaWhatsAppHandoff" href="https://wa.me/16783870355" target="_blank" rel="noopener noreferrer">Open WhatsApp</a>
+        </div>
+      </section>
+      <div class="maria-widget-actions">
+        <a class="button secondary" id="mariaMainIntake" href="#source">Open full intake</a>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <p>&copy; 2026 Rowtronic LLC. Alpha Platinum Auto Broker DBA. Independent vehicle procurement concierge.</p>
+    <p id="poweredByLine">Powered by Rowtronic LLC | Custom Web Design & AI Receptionist Agents | +1 (404) 664-1309</p>
+    <nav class="footer-links" aria-label="Legal and accessibility">
+      <a href="privacy.html">Privacy Notice</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="refunds.html" data-refund-link>Refund Policy</a>
+      <a href="accessibility.html">Accessibility</a>
+      <a href="mailto:rowtronicconsulting@gmail.com?subject=Alpha%20Platinum%20Website%20Support">Website Support</a>
+    </nav>
+  </footer>
+
+  <script src="preview-guard.js"></script>
+  <script src="featured-targets.js?v=1"></script>
+  <script src="app.js?v=maria-chat-1"></script>
+</body>
+</html>
